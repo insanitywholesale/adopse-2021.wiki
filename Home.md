@@ -7,10 +7,19 @@ Welcome to the adopse-2021 wiki!
 - invite 5/6 atoma sto repo (egine)
 - empeiria/gnwseis
   * alex: frontend kyriws
-  * antonis: frontend / uxdesign
+  * antonis: frontend / design
   * angelos: backend
   * katerina: apola
   * apostolos: apola
 - roloi
-- domh project
+  * alex: ux testing
+  * antonis: ux design
+  * angelos: backend
+  * katerina: ui design
+  * apostolos: databases
 - vasika functional requirements
+  * login (authn/authz)
+  * dhmiourgia erwthsewn
+  * dhmiourgia aksiologhsewn
+  * dienergeia aksiologhshs
+  * epanaxrhsimopoihsh erwthsewn
