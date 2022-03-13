@@ -6,7 +6,7 @@ Welcome to the adopse-2021 wiki!
 - kaname repo (profanws edw)
 - invite 5/6 atoma sto repo (egine)
 - empeiria/gnwseis
-  * alex: frontend kyriws
+  * alex: frontend /design / backend 
   * antonis: frontend / design
   * angelos: backend
   * katerina: apola
