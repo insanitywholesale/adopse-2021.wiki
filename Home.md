@@ -23,3 +23,14 @@ Welcome to the adopse-2021 wiki!
   * dhmiourgia aksiologhsewn
   * dienergeia aksiologhshs
   * epanaxrhsimopoihsh erwthsewn
+- tools
+  * .NET core 6 (kai entityframework core)
+  * postgres (mporei kai mysql)
+  * visual studio code
+- organwsh
+  * functional requirements se google sheets
+  * evdomadiaies synanthseis sto discord kyriakh 14:00
+- mexri thn epomenh vdomada
+  * basic setup to project (angelos)
+  * prototype gia UI (antonis)
+  * oristikopoihsh domhs efarmoghs (oloi, tha epikoinwnhsoyme apo konta kai thn tetarth)
