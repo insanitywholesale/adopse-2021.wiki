@@ -19,7 +19,7 @@
 ![register individual](https://user-images.githubusercontent.com/57224825/159144325-df8e1d37-3cc1-4242-87a8-64a33b6e334b.jpg)
 
 ***
-## Register Organisatio
+## Register Organisation
 ![register organisation](https://user-images.githubusercontent.com/57224825/159144331-b51e7de8-1e79-41ed-8e10-544529f36ef0.jpg)
 ***
 ## Login
