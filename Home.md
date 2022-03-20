@@ -9,7 +9,7 @@
 * Application Design
 
   * Logo
-  * Prototype
+  * [Prototype](https://github.com/insanitywholesale/adopse-2021/wiki/UI-Prototype)
 
 * Application Deployment
 
