@@ -10,3 +10,17 @@
    * Συζήτηση για την αρχιτεκτονική
    * Ραντεβού για το prototype review
    * Ανάθεση σχεδιασμού λειτουργιών και υποσυστημάτων της εφαρμογής
+## 31/3/2022
+  * Session 3
+    * architecture design
+    * egine apo konta kai den krathsame polles shmeiwseis
+## 3/4/2022
+ * Session 4
+    * Καλυτερα FR
+    * κοινη postgres
+    * συζητηση/demo entityframework
+    * json api docs
+    * βαθμολογια αποφασεις
+    * ξεκινημα frontend
+    * login ιδεες
+    * επαναφορα password (issue #13)
