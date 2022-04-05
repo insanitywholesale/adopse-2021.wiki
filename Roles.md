@@ -7,7 +7,7 @@
    [ΒΑΒΑΤΖΙΑΝΗ ΚΑΤΕΡΙΝΑ](https://github.com/cathv99)
 ***
    * UI - Design :\ 
-          [ΓΟΥΡΓΙΩΤΗΣ ΑΛΕΞΑΝΔΡΟΣ](https://github.com/a4bit)\
+          [ΓΟΥΡΓΙΩΤΗΣ ΑΛΕΞΑΝΔΡΟΣ](https://github.com/a4bit)
 ***
 * Development:\
 Back-End:\
