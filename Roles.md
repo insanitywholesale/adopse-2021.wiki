@@ -8,6 +8,7 @@
 ***
    * UI - Design :\ 
           [ΓΟΥΡΓΙΩΤΗΣ ΑΛΕΞΑΝΔΡΟΣ](https://github.com/a4bit)\
+***
 * Development:\
 Back-End:\
      [ΚΟΥΡΑΤΖΙΝΟΣ ΑΓΓΕΛΟΣ](https://github.com/insanitywholesale)\
