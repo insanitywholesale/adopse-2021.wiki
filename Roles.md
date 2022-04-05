@@ -6,6 +6,8 @@
    [ΒΑΛΣΑΜΗΣ ΑΝΤΩΝΙΟΣ](https://github.com/tony409val)\
    [ΒΑΒΑΤΖΙΑΝΗ ΚΑΤΕΡΙΝΑ](https://github.com/cathv99)
 ***
+    * UI - Design : \ 
+          [ΓΟΥΡΓΙΩΤΗΣ ΑΛΕΞΑΝΔΡΟΣ](https://github.com/a4bit)\
 * Development:\
 Back-End:\
      [ΚΟΥΡΑΤΖΙΝΟΣ ΑΓΓΕΛΟΣ](https://github.com/insanitywholesale)\
