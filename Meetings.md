@@ -24,3 +24,16 @@
     * ξεκινημα frontend
     * login ιδεες
     * επαναφορα password (issue #13)
+## 16/5/2022 Ατζεντα
+- τι λειπει
+    * frontend οθονη για την εξεταση, backend αποθηκευση απαντησεων
+    * frontend προσθηκη ηδη υπαρχοντων ερωτησεων στο evaluation
+    * backend login
+    * backend κατηγοριες για ερωτησεις
+    * frontend/backend κατηγοριες ερωτησεων
+    * backend διορθωση start και complete (/api/EvaluationEvent/5/status)
+    * [gogenjson](https://gitlab.com/insanitywholesale/gogenjson) template/config για φορτωση τυχαιων δεδομενων
+    * backend ελεγχος εαν το evaluation ειναι completed και αν ναι να μη μπορουν να γινουν αλλαγες
+    * dockerfiles (1 για backend, 1 για frontend, 1 και για τα δυο (ισως))
+    * συνδεση backend και frontend
+    * backend συμπληρωση του πεδιου created_by (προσθηκη στο POST)
