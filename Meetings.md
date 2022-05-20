@@ -31,9 +31,9 @@
     * backend login
     * backend κατηγοριες για ερωτησεις
     * frontend/backend κατηγοριες ερωτησεων
-    * backend διορθωση start και complete (/api/EvaluationEvent/5/status)
+    * ~~backend διορθωση start και complete (/api/EvaluationEvent/5/status)~~
     * [gogenjson](https://gitlab.com/insanitywholesale/gogenjson) template/config για φορτωση τυχαιων δεδομενων
     * backend ελεγχος εαν το evaluation ειναι completed και αν ναι να μη μπορουν να γινουν αλλαγες
-    * dockerfiles (1 για backend, 1 για frontend, 1 και για τα δυο (ισως))
+    * ~~dockerfiles (1 για backend, 1 για frontend, 1 και για τα δυο (ισως))~~
     * συνδεση backend και frontend
-    * backend συμπληρωση του πεδιου created_by (προσθηκη στο POST)
+    * backend συμπληρωση του πεδιου created_by (προσθηκη στο POST οταν γίνει το login)
